@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digitalización Dorada - Proponer herramienta</title>
+
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/componentes.css">
+    <link rel="stylesheet" href="assets/css/formularios.css">
+    <link rel="stylesheet" href="assets/css/perfil.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <div class="logo-icono">D</div>
+
+            <h1>
+                Digitalización Dorada
+                <span>Repositorio de herramientas digitales</span>
+            </h1>
+        </div>
+
+        <nav class="acciones-header">
+            <a href="index.html">Inicio</a>
+            <a href="registrarse.html">Registrarse</a>
+        </nav>
+    </header>
+
+    <div class="contenedor perfil-layout">
+        <aside class="menu-perfil">
+            <h2>Mi cuenta</h2>
+
+            <div class="lista-categorias">
+                <a href="perfil.html" class="categoria">
+                    <span class="categoria-icono">🏠</span>
+                    Resumen
+                </a>
+
+                <a href="#" class="categoria">
+                    <span class="categoria-icono">✅</span>
+                    Herramientas leídas
+                </a>
+
+                <a href="#" class="categoria">
+                    <span class="categoria-icono">💬</span>
+                    Mis comentarios
+                </a>
+
+                <a href="proponer-herramienta.html" class="categoria activa">
+                    <span class="categoria-icono">📝</span>
+                    Herramientas propuestas
+                </a>
+
+                <a href="#" class="categoria">
+                    <span class="categoria-icono">⚙️</span>
+                    Configuración
+                </a>
+
+                <a href="#" class="categoria categoria-salir">
+                    <span class="categoria-icono">🚪</span>
+                    Cerrar sesión
+                </a>
+            </div>
+        </aside>
+
+        <main class="contenedor-formulario">
+            <section class="formulario-card">
+                <div class="formulario-encabezado">
+                    <div class="formulario-icono">📝</div>
+
+                    <h2>Proponer una nueva herramienta</h2>
+
+                    <p>
+                        Comparte una herramienta digital que consideres útil para otros estudiantes.
+                    </p>
+                </div>
+
+                <form class="formulario formulario-propuesta">
+                    <div class="grupo-formulario">
+                        <label for="nombre-herramienta">Nombre de la herramienta</label>
+                        <input 
+                            type="text" 
+                            id="nombre-herramienta" 
+                            name="nombre-herramienta" 
+                            placeholder="Ej: Intranet INACAP" 
+                            required
+                        >
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="categoria">Categoría sugerida</label>
+                        <input 
+                            type="text" 
+                            id="categoria" 
+                            name="categoria" 
+                            placeholder="Ej: Estudio" 
+                            required
+                        >
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="descripcion">¿Para qué sirve?</label>
+                        <textarea 
+                            id="descripcion" 
+                            name="descripcion" 
+                            rows="4"
+                            placeholder="Ej: Sirve para revisar información institucional, horarios, notas y comunicados."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="recomendacion">¿Por qué la recomiendas?</label>
+                        <textarea 
+                            id="recomendacion" 
+                            name="recomendacion" 
+                            rows="4"
+                            placeholder="Ej: La recomiendo porque al principio puede ser difícil de usar, pero es muy útil para estudiar."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="nivel">Nivel de dificultad</label>
+
+                        <select id="nivel" name="nivel" required>
+                            <option value="">Selecciona la dificultad de uso</option>
+                            <option value="basico">Básico</option>
+                            <option value="intermedio">Intermedio</option>
+                            <option value="avanzado">Avanzado</option>
+                        </select>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="enlace">Enlace oficial opcional</label>
+                        <input 
+                            type="url" 
+                            id="enlace" 
+                            name="enlace" 
+                            placeholder="Ej: https://www.inacap.cl"
+                        >
+                    </div>
+
+                    <button type="submit" class="btn-formulario">
+                        Enviar para revisión
+                    </button>
+                </form>
+            </section>
+
+            <section class="formulario-info">
+                <h2>Importante</h2>
+
+                <div class="beneficio-formulario">
+                    <span>📝</span>
+                    <p>
+                        Tu propuesta será revisada por nuestro equipo antes de ser publicada.
+                    </p>
+                </div>
+
+                <div class="beneficio-formulario">
+                    <span>💬</span>
+                    <p>
+                        Te notificaremos a través de un mensaje cuando tengamos novedades sobre ella.
+                    </p>
+                </div>
+
+                <div class="beneficio-formulario">
+                    <span>⭐</span>
+                    <p>
+                        Muchas gracias por tu tiempo y esfuerzo. Estás ayudando a que la comunidad de estudiantes sea más grande, cercana y amigable.
+                    </p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="footer-simple">
+        <p>© 2026 Digitalización Dorada · Proyecto educativo de inclusión digital</p>
+    </footer>
+</body>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digitalización Dorada - Iniciar sesión</title>
+
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/componentes.css">
+    <link rel="stylesheet" href="assets/css/formularios.css">
+    <link rel="stylesheet" href="assets/css/login.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <div class="logo-icono">D</div>
+
+            <h1>
+                Digitalización Dorada
+                <span>Repositorio de herramientas digitales</span>
+            </h1>
+        </div>
+
+        <nav class="acciones-header">
+            <a href="index.html">Inicio</a>
+            <a href="login.html" class="activo">Iniciar sesión</a>
+            <a href="registrarse.html" class="btn-header">Registrarse</a>
+        </nav>
+    </header>
+
+    <main class="contenedor contenedor-login">
+        <section class="formulario-card login-card">
+            <div class="formulario-encabezado">
+                <div class="formulario-icono">🔐</div>
+
+                <h2>Iniciar sesión</h2>
+
+                <p>
+                    Ingresa con tu correo y contraseña para acceder a tu perfil,
+                    revisar tus herramientas leídas y proponer nuevos contenidos.
+                </p>
+            </div>
+
+            <form class="formulario formulario-login">
+                <div class="grupo-formulario">
+                    <label for="correo">Correo electrónico</label>
+                    <input 
+                        type="email" 
+                        id="correo" 
+                        name="correo" 
+                        placeholder="Ej: nombre@correo.com" 
+                        required
+                    >
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="password">Contraseña</label>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        placeholder="Ingresa tu contraseña" 
+                        required
+                    >
+                </div>
+
+                <div class="opciones-login">
+                    <label class="recordarme">
+                        <input type="checkbox" name="recordarme">
+                        Recordarme
+                    </label>
+
+                    <a href="#" class="link-formulario">¿Olvidaste tu contraseña?</a>
+                </div>
+
+                <a href="perfil.html" class="btn-formulario">
+                        iniciar sesión
+                </a>
+
+                <p class="texto-cambio-formulario">
+                    ¿Aún no tienes cuenta?
+                    <a href="registrarse.html">Regístrate aquí</a>
+                </p>
+            </form>
+        </section>
+
+        <section class="formulario-info login-info">
+            <h2>¿Qué puedes hacer al iniciar sesión?</h2>
+
+            <div class="beneficio-formulario">
+                <span>✅</span>
+                <p>Guardar las herramientas que ya leíste.</p>
+            </div>
+
+            <div class="beneficio-formulario">
+                <span>💬</span>
+                <p>Comentar tu experiencia usando herramientas digitales.</p>
+            </div>
+
+            <div class="beneficio-formulario">
+                <span>📝</span>
+                <p>Proponer nuevas herramientas para que sean revisadas por el equipo.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-simple">
+        <p>© 2026 Digitalización Dorada · Proyecto educativo de inclusión digital</p>
+    </footer>
+</body>
+</html>

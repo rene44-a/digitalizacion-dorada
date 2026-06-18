@@ -1,0 +1,35 @@
+/* =========================
+   BASE / VARIABLES
+========================= */
+:root {
+  --dorado: #d4a017;
+  --dorado-claro: #fff3c4;
+  --azul-oscuro: #1f2a44;
+  --gris-fondo: #f5f6fa;
+  --gris-borde: #dcdde1;
+  --texto: #252525;
+  --blanco: #ffffff;
+  --verde: #2e8b57;
+  --rojo-suave: #ffe6e6;
+  --sombra: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--gris-fondo);
+  color: var(--texto);
+}
+
+a {
+  color: inherit;
+}
+
+main {
+  padding: 30px;
+}

@@ -1,0 +1,270 @@
+/* =========================
+   CATEGORÍAS
+========================= */
+.lista-categorias {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.categoria {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid var(--gris-borde);
+  border-radius: 12px;
+  background: var(--blanco);
+  color: var(--texto);
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.categoria:hover,
+.categoria.activa {
+  background: var(--dorado-claro);
+  border-color: var(--dorado);
+  transform: translateX(4px);
+}
+
+.categoria-icono {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: var(--dorado-claro);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+/* =========================
+   FILTROS
+========================= */
+.filtros {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filtros button {
+  border: 1px solid var(--gris-borde);
+  background: var(--blanco);
+  border-radius: 999px;
+  padding: 9px 14px;
+  cursor: pointer;
+}
+
+.filtros button.activo {
+  background: var(--azul-oscuro);
+  color: var(--blanco);
+}
+
+/* =========================
+   TARJETAS DE HERRAMIENTAS
+========================= */
+.tarjeta {
+  background: var(--blanco);
+  border: 1px solid var(--gris-borde);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--sombra);
+  transition: 0.2s ease;
+}
+
+.tarjeta:hover {
+  transform: translateY(-5px);
+}
+
+.tarjeta-imagen {
+  height: 145px;
+  background: linear-gradient(135deg, #eceff6, var(--dorado-claro));
+  display: grid;
+  place-items: center;
+  font-size: 54px;
+}
+
+.tarjeta-contenido {
+  padding: 18px;
+}
+
+.tarjeta h3 {
+  color: var(--azul-oscuro);
+  margin-bottom: 8px;
+  font-size: 21px;
+}
+
+.tarjeta p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.tag,
+.estado {
+  display: inline-block;
+  background: var(--dorado-claro);
+  color: #6b4f00;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.tag {
+  margin-bottom: 10px;
+}
+
+.estado {
+  margin-top: 8px;
+}
+
+.estrellas {
+  color: var(--dorado);
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 14px;
+  color: #555;
+}
+
+/* =========================
+   BOTONES
+========================= */
+.tarjeta button,
+.bloque button,
+.form-publicar button {
+  width: 100%;
+  border: none;
+  background: var(--azul-oscuro);
+  color: var(--blanco);
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.tarjeta button:hover,
+.bloque button:hover,
+.form-publicar button:hover {
+  background: #111a2e;
+}
+
+/* =========================
+   BLOQUES INFERIORES
+========================= */
+.bloque,
+.form-publicar {
+  background: var(--blanco);
+  border: 1px solid var(--gris-borde);
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: var(--sombra);
+}
+
+.bloque h2,
+.form-publicar h2 {
+  color: var(--azul-oscuro);
+  margin-bottom: 14px;
+}
+
+.bloque p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.pasos {
+  margin: 14px 0 18px 20px;
+  line-height: 1.7;
+}
+
+.comentarios {
+  margin-top: 18px;
+  border-top: 1px solid var(--gris-borde);
+  padding-top: 18px;
+}
+
+.comentario {
+  background: #f8f8f8;
+  border-left: 4px solid var(--dorado);
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.hero-propuesta {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.hero-texto {
+  display: grid;
+  gap: 12px;
+}
+
+.etiqueta-hero {
+  width: fit-content;
+  background: var(--dorado-claro);
+  color: var(--azul-oscuro);
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.hero-texto h2 {
+  color: var(--azul-oscuro);
+  font-size: 32px;
+  margin: 0;
+}
+
+.hero-texto p {
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.hero-card-accion {
+  display: grid;
+  gap: 14px;
+  text-align: left;
+}
+
+.hero-card-accion strong {
+  color: var(--azul-oscuro);
+  font-size: 20px;
+}
+
+.hero-card-accion p {
+  color: #555;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.btn-hero {
+  display: inline-block;
+  width: fit-content;
+  text-decoration: none;
+  background: var(--dorado);
+  color: var(--azul-oscuro);
+  padding: 12px 18px;
+  border-radius: 14px;
+  font-weight: 800;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.btn-hero:hover {
+  background: #e1ad22;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}

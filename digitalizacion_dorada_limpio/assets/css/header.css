@@ -1,0 +1,84 @@
+/* =========================
+   HEADER
+========================= */
+header {
+  width: 100%;
+  background: var(--azul-oscuro);
+  color: var(--blanco);
+  padding: 18px 32px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: var(--sombra);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 230px;
+}
+
+.logo-icono {
+  width: 42px;
+  height: 42px;
+  background: var(--dorado);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+  color: var(--azul-oscuro);
+  font-size: 20px;
+}
+
+.logo h1 {
+  font-size: 20px;
+  line-height: 1.1;
+}
+
+.logo span {
+  display: block;
+  font-size: 12px;
+  font-weight: normal;
+  color: #f3df9c;
+}
+
+.buscador {
+  flex: 1;
+  display: flex;
+}
+
+.buscador input {
+  width: 100%;
+  padding: 13px 16px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.acciones-header {
+  margin-left: auto;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.acciones-header a {
+  padding: 13px 18px;
+  border-radius: 10px;
+  background: var(--dorado);
+  color: var(--azul-oscuro);
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.acciones-header .btn-secundario {
+  background: transparent;
+  color: var(--blanco);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}

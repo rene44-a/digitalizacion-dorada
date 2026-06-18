@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digitalización Dorada</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/componentes.css">
+    <link rel="stylesheet" href="assets/css/formularios.css">
+    <link rel="stylesheet" href="assets/css/login.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+        <div class="logo-icono">D</div>
+        <h1>
+            Digitalización Dorada
+            <span>Repositorio de herramientas digitales</span>
+        </h1>
+        </div>
+
+        <div class="buscador">
+            <input type="search" id="inputBusqueda" placeholder="Buscar herramientas, categorías o material de estudio..." />
+        </div>
+
+        <nav class="acciones-header">
+            <a href="index.html"  class="activo">Inicio</a>
+            <a href="login.html">Iniciar sesión</a>
+            <a href="registrarse.html">Registrarse</a>
+        </nav>
+    </header>
+    <div class="contenedor">
+        <aside>
+            <h2>Categorías</h2>
+
+            <div class="lista-categorias">
+                <div class="categoria" data-categoria="recomendadas">
+                    <span class="categoria-icono">⭐</span>
+                    Recomendadas
+                </div>
+
+                <div class="categoria" data-categoria="comunicacion">
+                    <span class="categoria-icono" >💬</span>
+                    Comunicación
+                </div>
+
+                <div class="categoria" data-categoria="estudio">
+                    <span class="categoria-icono" >📚</span>
+                    Estudio
+                </div>
+
+                <div class="categoria" data-categoria="seguridad">
+                    <span class="categoria-icono" >🛡️</span>
+                    Seguridad digital
+                </div>
+
+                <div class="categoria" data-categoria="tramites">
+                    <span class="categoria-icono" >🏦</span>
+                    Trámites y bancos
+                </div>
+
+                <div class="categoria" data-categoria="ia">
+                    <span class="categoria-icono" >🧠</span>
+                    Inteligencia artificial
+                </div>
+
+                <div class="categoria" data-categoria="nube">
+                    <span class="categoria-icono" >☁️</span>
+                    Nube y archivos
+                </div>
+
+                <div class="categoria" data-categoria="salud">
+                    <span class="categoria-icono" >❤️</span>
+                    Salud digital
+                </div>
+            </div>
+        </aside>
+        <main>
+            <section class="hero hero-propuesta">
+                <div class="hero-texto">
+                    <span class="etiqueta-hero">Participa en la comunidad</span>
+
+                    <h2>¿Conoces una herramienta digital útil?</h2>
+
+                    <p>
+                        Ayúdanos a construir este repositorio recomendando una herramienta que te haya servido
+                        para estudiar, comunicarte, organizarte o realizar trámites digitales.
+                    </p>
+
+                    <p>
+                        Tu propuesta será revisada antes de publicarse para que otros estudiantes puedan aprender
+                        de forma simple y acompañada.
+                    </p>
+                </div>
+
+                <div class="hero-card hero-card-accion">
+                    <strong>Recomienda una herramienta</strong>
+
+                    <p>
+                        Comparte el nombre, la categoría y una breve explicación de por qué puede ayudar a otros usuarios.
+                    </p>
+
+                    <a href="propuestaHerr.html" class="btn-hero">
+                        Proponer herramienta
+                    </a>
+                </div>
+            </section>
+            <section>
+                <div class="seccion-titulo">
+                    <h2>Herramientas</h2>
+
+                    <div class="filtros">
+                        <button class="activo" data-dificultad="todas">Todas</button>
+                        <button data-dificultad="facil">Fácil</button>
+                        <button data-dificultad="intermedio">Intermedio</button>
+                        <button data-dificultad="avanzado">Avanzado</button>
+                    </div>
+                </div>
+
+                <div class="grid-tarjetas">
+                    <article class="tarjeta" data-categoria="estudio" data-dificultad="facil" data-recomendada="si">
+                        <div class="tarjeta-imagen">🎨</div>
+                        <div class="tarjeta-contenido">
+                        <span class="tag">Estudio / Diseño</span>
+                        <h3>Canva</h3>
+                        <p>Permite crear presentaciones, afiches e imágenes usando plantillas simples.</p>
+                        <div class="estrellas">★★★★☆</div>
+                        <div class="meta">
+                            <span>Dificultad: Fácil</span>
+                        </div>
+                        <button>Ver herramienta</button>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta" data-categoria="comunicacion" data-dificultad="facil" data-recomendada="si">
+                        <div class="tarjeta-imagen">📧</div>
+                        <div class="tarjeta-contenido">
+                        <span class="tag">Comunicación</span>
+                        <h3>Gmail</h3>
+                        <p>Servicio de correo electrónico para enviar, recibir y organizar mensajes.</p>
+                        <div class="estrellas">★★★★★</div>
+                        <div class="meta">
+                            <span>Dificultad: Fácil</span>
+                        </div>
+                        <button>Ver herramienta</button>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta" data-categoria="nube" data-dificultad="intermedio">
+                        <div class="tarjeta-imagen">☁️</div>
+                        <div class="tarjeta-contenido">
+                        <span class="tag">Nube y archivos</span>
+                        <h3>Google Drive</h3>
+                        <p>Permite guardar archivos en línea y compartir documentos con otras personas.</p>
+                        <div class="estrellas">★★★★☆</div>
+                        <div class="meta">
+                            <span>Dificultad: Intermedia</span>
+                        </div>
+                        <button>Ver herramienta</button>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta" data-categoria="ia" data-dificultad="intermedio" data-recomendada="si">
+                        <div class="tarjeta-imagen" >🧠</div>
+                        <div class="tarjeta-contenido">
+                        <span class="tag">Inteligencia artificial</span>
+                        <h3>ChatGPT</h3>
+                        <p>Asistente digital que ayuda a redactar, estudiar, resumir y resolver dudas.</p>
+                        <div class="estrellas">★★★★★</div>
+                        <div class="meta">
+                            <span>Dificultad: Intermedia</span>
+                        </div>
+                        <button>Ver herramienta</button>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta" data-categoria="comunicacion" data-dificultad="intermedio" data-recomendada="si">
+                        <div class="tarjeta-imagen">📹</div>
+                        <div class="tarjeta-contenido">
+                        <span class="tag">Comunicación</span>
+                        <h3>Zoom</h3>
+                        <p>Herramienta para realizar videollamadas, clases en línea y reuniones.</p>
+                        <div class="estrellas">★★★★☆</div>
+                        <div class="meta">
+                            <span>Dificultad: Intermedia</span>
+                        </div>
+                        <button>Ver herramienta</button>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta" data-categoria="tramites" data-dificultad="avanzado">
+                        <div class="tarjeta-imagen">🔐</div>
+                        <div class="tarjeta-contenido">
+                        <span class="tag">Trámites digitales</span>
+                        <h3>Clave Única</h3>
+                        <p>Permite acceder a trámites del Estado de Chile de manera segura.</p>
+                        <div class="estrellas">★★★☆☆</div>
+                        <div class="meta">
+                            <span>Dificultad: Avanzado</span>
+                        </div>
+                        <button>Ver herramienta</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
+    <footer class="footer-simple">
+        <p>© 2026 Digitalización Dorada · Proyecto educativo de inclusión digital</p>
+    </footer>
+<script src="assets/js/categorias.js"></script>
+<script src="assets/js/busqueda.js"></script>
+</body>
+</html>

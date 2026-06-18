@@ -1,0 +1,231 @@
+/* =========================
+   FORMULARIO PARA PUBLICAR
+========================= */
+.form-publicar form {
+  display: grid;
+  gap: 12px;
+}
+
+.form-publicar input,
+.form-publicar select,
+.form-publicar textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--gris-borde);
+  border-radius: 10px;
+  font-family: inherit;
+}
+
+/* =========================
+   REGISTRO / INICIO DE SESIÓN
+========================= */
+.contenedor-formulario {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.formulario-card,
+.formulario-info {
+  background: var(--blanco);
+  border: 1px solid var(--gris-borde);
+  border-radius: 18px;
+  box-shadow: var(--sombra);
+  padding: 28px;
+}
+
+.formulario-card {
+  padding: 34px;
+}
+
+.formulario-encabezado {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.formulario-icono {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  background: var(--dorado-claro);
+  color: var(--azul-oscuro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+.formulario-encabezado h2 {
+  color: var(--azul-oscuro);
+  margin-bottom: 8px;
+}
+
+.formulario-encabezado p {
+  color: #666;
+  line-height: 1.5;
+}
+
+.formulario-registro {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.formulario {
+  display: grid;
+  gap: 18px;
+}
+
+.grupo-formulario {
+  display: grid;
+  gap: 8px;
+}
+
+.grupo-formulario label {
+  color: var(--azul-oscuro);
+  font-weight: 700;
+}
+
+.grupo-formulario input,
+.grupo-formulario select,
+.grupo-formulario textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--gris-borde);
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 15px;
+  color: var(--texto);
+  background-color: var(--blanco);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+/* TEXTAREA MÁS CÓMODO */
+.grupo-formulario textarea {
+  resize: vertical;
+  min-height: 110px;
+  line-height: 1.5;
+}
+
+.grupo-formulario input:focus,
+.grupo-formulario select:focus,
+.grupo-formulario textarea:focus {
+  border-color: var(--dorado);
+  box-shadow: 0 0 0 4px rgba(212, 160, 23, 0.18);
+  background-color: #fffdf6;
+}
+
+.grupo-formulario input::placeholder,
+.grupo-formulario textarea::placeholder {
+  color: #999;
+}
+
+.grupo-formulario input:focus,
+.grupo-formulario select:focus {
+  border-color: var(--dorado);
+  background: var(--blanco);
+  box-shadow: 0 0 0 4px rgba(212, 160, 23, 0.15);
+}
+
+.opcion-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.opcion-check input {
+  margin-top: 4px;
+  accent-color: var(--dorado);
+}
+
+.btn-formulario {
+  width: 100%;
+  border: none;
+  border-radius: 14px;
+  padding: 14px 18px;
+  background: var(--dorado);
+  color: var(--azul-oscuro);
+  font-weight: 800;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.btn-formulario:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  background: #e1ad22;
+}
+
+.texto-cambio-formulario {
+  text-align: center;
+  color: #555;
+}
+
+.texto-cambio-formulario a {
+  color: var(--azul-oscuro);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.texto-cambio-formulario a:hover {
+  color: var(--dorado);
+}
+
+.formulario-info {
+  padding: 34px;
+  background: linear-gradient(135deg, var(--azul-oscuro), #2f3d63);
+  color: var(--blanco);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+}
+
+.formulario-info h2 {
+  color: var(--azul-oscuro);
+  margin-bottom: 18px;
+}
+
+.beneficio-formulario {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px;
+  border-radius: 14px;
+  background: var(--gris-fondo);
+  margin-bottom: 14px;
+}
+
+.beneficio-formulario span {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--dorado-claro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.beneficio-formulario p {
+  margin: 0;
+  color: #555;
+  line-height: 1.5;
+}
+
+.login-contenedor {
+  grid-template-columns: 1fr;
+  max-width: 620px;
+}
+
+.login-card {
+  width: 100%;
+}

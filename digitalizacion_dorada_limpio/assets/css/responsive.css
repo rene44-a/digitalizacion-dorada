@@ -1,0 +1,141 @@
+/* =========================
+   RESPONSIVE GENERAL
+========================= */
+@media (max-width: 1050px) {
+  header {
+    flex-wrap: wrap;
+  }
+
+  .contenedor {
+    grid-template-columns: 1fr;
+  }
+
+  aside {
+    border-right: none;
+    border-bottom: 1px solid var(--gris-borde);
+  }
+
+  .lista-categorias {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .grid-tarjetas {
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+  }
+
+  .hero,
+  .zona-inferior,
+  .contenedor-formulario {
+    grid-template-columns: 1fr;
+  }
+
+  .formulario-info {
+    order: -1;
+  }
+}
+
+@media (max-width: 900px) {
+  .perfil-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .resumen-perfil,
+  .lista-herramientas-leidas {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  header {
+    padding: 16px;
+  }
+
+  .buscador,
+  .acciones-header {
+    width: 100%;
+  }
+
+  .acciones-header a {
+    flex: 1;
+    text-align: center;
+  }
+
+  main {
+    padding: 18px;
+  }
+
+  .grid-tarjetas,
+  .resumen,
+  .lista-categorias {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h2 {
+    font-size: 24px;
+  }
+
+  .contenedor-formulario,
+  .perfil-layout {
+    padding: 0 16px;
+    margin: 24px auto;
+  }
+
+  .formulario-card,
+  .formulario-info,
+  .perfil-card,
+  .ultimas-herramientas,
+  .menu-perfil {
+    padding: 22px;
+    border-radius: 22px;
+  }
+
+  .perfil-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .perfil-avatar {
+    width: 82px;
+    height: 82px;
+    font-size: 2rem;
+  }
+
+  .formulario-encabezado h2,
+  .formulario-info h2 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .contenedor-formulario {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .perfil-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .formulario-card,
+  .formulario-info {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 850px) {
+  .hero-propuesta {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-texto h2 {
+    font-size: 26px;
+  }
+
+  .btn-hero {
+    width: 100%;
+    text-align: center;
+  }
+}

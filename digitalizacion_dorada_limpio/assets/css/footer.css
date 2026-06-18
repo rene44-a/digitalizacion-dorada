@@ -1,0 +1,16 @@
+/* =========================
+   FOOTER
+========================= */
+.footer-simple {
+  background: var(--azul-oscuro);
+  color: var(--blanco);
+  padding: 22px 32px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.footer-simple p {
+  margin: 0;
+  font-size: 14px;
+  color: #f3df9c;
+}
